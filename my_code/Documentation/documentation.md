@@ -72,13 +72,11 @@ I then looked through my notes from lectures and task help to solve the task.
 Oppgave 3
 3.1
 https://docs.python.org/3/howto/ipaddress.html for reading about the ipaddress module
-Google search: "why do i get syntax error when I try to use except valueerror in python"
-Reading the AI info at the top of the screen I realized I forgot to add a try block before
-adding except valueerror. This fixed my problem. Not sure if this is AI use so I will add it to
-both pieces of documentation.
-I have also attempted to solve the task without importing ipaddress, but I had to ask Copilot AI
-to write the code for me, and it was still too advanced for me to understand, so I added comments
-from the AI explaining every step of the code.
+Revised:
+Deleted previous code that was AI made. Rewrote and asked
+Copilot for some assistance with the code I wrote.
+Imported:
+ipaddress - to handle the format of ip addresses more easily.
 
 3.2
 https://www.datacamp.com/tutorial/python-absolute-value-a-quick-tutorial?dc_referrer=https%3A%2F%2Fwww.google.com%2F
@@ -87,19 +85,20 @@ print a positive number of days regardless of the inputs. Absolute values.
 I also used "Python Crash Course" for information about the datetime module.
 
 3.3
+Revised:
+Changed code into a function.
+Documented in "AIuse.md", as I had to get help from CoPilot.
 https://stackoverflow.com/questions/3380726/converting-an-rgb-color-tuple-to-a-hexidecimal-string
 https://stackoverflow.com/a/63569129/31359168
 The above links for help as I couldn't find anything about converting RGB to Hex in
 Python Crash Course.
-I used Python Crash Course to find out how to convert str to int in order to make the program work
-properly.
 https://www.geeksforgeeks.org/python/base64-b16encode-in-python/
 Someone in the first links mentioned base64 and b16encode for converting RGB to Hex and I used
 the above link to read up on the usage.
 https://stackoverflow.com/questions/8908287/why-do-i-need-b-to-encode-a-string-with-base64
 https://stackoverflow.com/a/8909233/31359168
 The contents of the link above I used to figure out why there is a "b" in my print when using
-this method for converting RGB to Hex. I could not get it ecoded to print without the "b".
+this method for converting RGB to Hex. I could not get it encoded to print without the "b".
 
 3.4
 The task was a little sensory overload with its message, so I ran it through the AI in order to 

@@ -82,23 +82,62 @@ No AI use. I reviewed notes from lectures and previous excercises to solve this 
 ----------------------------------------------------------------------
 
 3.1
-Google search: "why do i get syntax error when I try to use except valueerror in python"
-Reading the AI info at the top of the screen I realized I forgot to add a try block before
-adding except valueerror. This fixed my problem. Not sure if this is AI use so I will add it to
-both pieces of documentation.
-Revisited in an attempt to solve the task without importing ipaddress.
+Revised:
+Rewrote code with the use of ipaddress module.
+My code did not work, so I had to turn to Copilot for help.
 Copilot AI:
 Prompt:
-"In Python, can you give me an example for how to accept input from a user that makes up
-an IP address, without importing ipaddress, that also checks that ip address is valid?"
-"Is there a simpler way to do the exact same thing, also without importing ipaddress?"
-"Can you explain every step of this code and what it does?"
+"Why is this function not working?
+def valid_ip(ip_input):    
+    try:
+        ip = ipaddress.ip_address(ip_input)
+        ip_input = input("Enter ip address: ")
+        print(ip)
+    except ValueError:
+        print("Invalid characters. Use numbers from 0 - 255")
+        if ip_input.isip():
+            return True
+        else:
+            return False"
+Copilot then explained my errors and explained why my code 
+did not work.
 
 3.2
 No AI use, only Python Crash Course and the
 web page I have documented in "documentation.md"
 
 3.3
+Revised:
+CoPilot AI. Code copied and pasted.
+I was initially able to solve the task using the information
+documented in "documentation.md", but during revision I noticed
+I had not made the program into a function. When I did it no longer
+worked, so I asked Copilot for help.
+Prompt:
+"Why is this code not working?
+
+from base64 import b16encode
+
+rgb_input1 = input("Enter first RGB value: (ex: 205)")
+rgb_input2 = input("Enter second RGB value: (ex: 92)")
+rgb_input3 = input("Enter third RGB value: (ex: 92)")
+
+def rgb_to_hex():
+    try:
+
+        rgb_input1 = int(rgb_input1)
+        rgb_input2 = int(rgb_input2)
+        rgb_input3 = int(rgb_input3)
+        rgb_triplet = (rgb_input1, rgb_input2, rgb_input3)
+        print("Hex code:")
+        print(b'#'+b16encode(bytes(rgb_triplet)))
+
+    except ValueError:
+        print("Invalid input, please stay in RGB range between 0 and 255")
+
+rgb_to_hex()"
+
+Copilot explained the errors and produced an improved version.
 
 
 3.4

@@ -8,7 +8,7 @@ def get_genre_and_amount(genre="Sjanger"):
     #Arbeidskrav1 specific function
 
     # File we will be working with:
-    filename = "bokutlån.csv"
+    filename = "../Oppgave5/bokutlån.csv"
     # Check if file exists before trying to open:
     if not os.path.exists(filename):
         print(f"The file {filename} Was not found in directory.\n"
