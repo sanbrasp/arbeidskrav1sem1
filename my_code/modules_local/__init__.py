@@ -1,0 +1,3 @@
+from .file_management_using_pathlib import create_dir_and_random_files, create_dir, generate_random_filenames, read_and_sort_files
+from .colour_management import rgb_to_hex
+from .genre_finder import get_genre_and_amount

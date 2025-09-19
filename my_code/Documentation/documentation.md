@@ -101,9 +101,7 @@ The contents of the link above I used to figure out why there is a "b" in my pri
 this method for converting RGB to Hex. I could not get it encoded to print without the "b".
 
 3.4
-The task was a little sensory overload with its message, so I ran it through the AI in order to 
-more easily break it down and understand what it said. I will ask for some help with this one to
-wrap my head around it.
+I created a text function to test my function "rgb_to_hex" and used pytest to run the test.
 
 ----------------------------------------------------------------------------------------
 
@@ -122,21 +120,9 @@ on how to solve it. Between then and now I have read more from Python Crash Cour
 as well as looked at examples from lectures, which allowed me to set the AI-code
 aside and rewrite it using resources from the book, previous lectures, and the 
 AI-code as means to learn.
-I decided to organize the task into bite-sized parts.
-I first created code that created a directory. I then wrote the code as a function,
-and created a module to store the function.
-Then I wrote code to create random filenames of a given amount with a set char.length
-of 8, which is one of the places where I had to check with the AI code to solve.
-Then I wrote this code as a function and stored it in the module.
-When I was left with two functions, I got started on writing code that would
-generate these random files into the folder I'd specified.
-I had to check in with the AI to ask why my code did not generate files into the
-folder, as I wasn't sure my suspicions were correct. I had indeed forgot to 
-write the process that actually creates the file. with open(filename) etc...
-I rectified this, and tested that the code really generated files.
-I then got on the task of stitching my functions together into one function.
-I did not use AI for this part.
-Code was then tested, and I also tested importing the function from the module.
+Revised again. Rewrote the code using pathlib instead of os after learning it was
+recommended. Used previous code for reference while rewriting. Asked AI for help
+using pathlib instead of os (documented in AIuse.md)
 
 4.2
 https://www.w3schools.com/python/ref_os_walk.asp
@@ -155,13 +141,15 @@ directory in my "Files" folder.
 I have spent 6 hours trying and failing to solve this task with no AI help.
 I tried looking up hints and help in forums, and made some attempts at using what I've learned
 until now in order to solve.
-Eventually I decided to give CoPilot the entire text block from task 5 - 5.1 and see what
-it would come up with. It turned out I had the right idea already, as the code from Copilot was
-very similar to what I had written myself. I must've just had some typo or indentation error 
-somewhere, in addition to not importing csv module, that caused my own program to output strange things that I did not ask for.
-Still, I was on the right path, just some minor errors, and I will be using the documentation that
-I had Copilot create for me to study the entire code and learn from it.
-Imported modules to handle csv and os for file handling.
+Prompt:
+"The entire block of text from assignment 5 including 5.1" (not sure if such a large block of text should be
+added to the documentation.)
+It turned out I had the right idea already, as the code from Copilot was very similar to what I had written myself.
+I had some errors that caused the code not to run. I also did not import csv module originally.
+I will be using the documentation that Copilot created for me to study the entire code and learn from it.
+Imported modules: 
+csv
+os
 
 5.2
 I reused large portions of the code from 5.1 to make the function. The code from 5.1 is, as
@@ -169,13 +157,17 @@ documented, AI generated, so the code in the function in 5.2 is also AI generate
 copy/pasted as I wrote the additions manually and used my own naming scheme. I also worked out where
 to place the code in relation to the rest of it myself.
 Imported libraries/modules:
-import csv - to handle csv file.
 import os - to handle file handling.
 from collections import defaultdict - to simplify creation of dictionary
 from datetime import datetime - to handle csv file error where a date-like value appeared in the
 "genre" column.
 
 5.3
+I used an example from Python Crash Course to set up reading of the file and extract the data I wanted,
+plus resources from previous lectures in order to set up try-except blocks and read the file using "with open".
+I did have to ask Copilot for some assistance here and there when my code would not work.
+I had, among other things, used a for loop to try to read the same file twice instead of extracting what I needed
+in the same loop.
 
 5.4
 

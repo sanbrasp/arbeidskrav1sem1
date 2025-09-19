@@ -4,7 +4,7 @@ import random
 import string
 
 
-def create_directory_and_files(new_directory, number_of_files):
+def create_dirs_and_f(new_directory, number_of_files):
     """Creates a directory if it doesn't exist already.
     Then it generates random files into that directory."""
 
@@ -30,7 +30,7 @@ def create_directory_and_files(new_directory, number_of_files):
         print(f"Created file: '{file_path}'.")
 
 
-def create_directory(new_directory):
+def create_folder(new_directory):
     """ Creates a new directory if it doesn't exist """
     file_path = os.path.join(new_directory)
     print(file_path)

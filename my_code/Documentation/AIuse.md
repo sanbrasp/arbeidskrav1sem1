@@ -184,6 +184,21 @@ The original AI code is stored in directory /Oppgave4/ai_code_used_for_learning.
 Throughout I did pass some smaller questions to the AI, which I was not sure if I
 had to include in this documentation.
 
+Rewritten to use pathlib instead of os. Rewrote code.
+Needed some help rewriting parts of it
+as I wasn't sure how to rewrite the code in the prompt below to use pathlib and not os.
+Copilot:
+Prompts:
+"How to rewrite this using pathlib Path instead of os?
+
+# File name creation:
+    file_extensions = ["txt", "csv", "log"]
+    for _ in range(number_of_files):
+        filename = "".join(random.choice(string.ascii_lowercase) for amount in range(8))
+        extension = random.choice(file_extensions)
+        full_file_name = filename + "." + extension
+        file_path = os.path.join(new_directory, full_file_name)"
+
 4.2
 
 
@@ -214,4 +229,22 @@ counts how many books of each genre have been loaned out.”
 (You shared a revised version of the code and asked again why the issue persisted.)
 “It works now!”
 (You confirmed the fix was successful.)
-“How do I set a default argument to a function so that I don't have to provide the argument?”"
+
+5.3
+In this task I used only the following from Copilot:
+Prompt:
+"Why is my code returning an empty directory for "extend_days"? (...my full code)"
+Response:
+"Thanks for sharing your code, Sandra! The issue is likely caused by reading the CSV file twice using 
+the same reader object. Once you've iterated over reader to populate loan_period, it's exhausted, so the second 
+loop for extend_days doesn't run."
+"Key Fixes:
+-Use reader = csv.reader(csv_file) directly on the file object.
+-Process both loan and extend_day inside the same loop.
+-Avoid reading the file with path.read_text().splitlines() — that’s unnecessary when using csv.reader."
+I did not copy the code. I only noticed what Copilot told me and made the changes manually.
+
+5.4
+
+
+5.5
