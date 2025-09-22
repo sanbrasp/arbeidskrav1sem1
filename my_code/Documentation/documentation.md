@@ -170,6 +170,9 @@ I had, among other things, used a for loop to try to read the same file twice in
 in the same loop.
 
 5.4
+Reused code.
+Asked Copilot for help with finding errors and help solving them.
+
 
 5.5
 

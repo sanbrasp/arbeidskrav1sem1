@@ -245,6 +245,10 @@ loop for extend_days doesn't run."
 I did not copy the code. I only noticed what Copilot told me and made the changes manually.
 
 5.4
+- Code reused from 5.2, which was AI generated.
+- Rewrote code, but asked Copilot for help when I ran into errors.
+- The prompts are very long as I passed copilot the full tracebacks
+- 
 
 
 5.5
