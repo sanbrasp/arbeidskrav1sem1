@@ -1,26 +1,26 @@
-Documentation for AI usage during this assignment:
-
-Not directly related to the Arbeidskrav, but I asked copilot
-how I should set up my __init__.py file in order to make imports
-smoother and more user friendly. I did not copy a reply, I only
-followed simple instructions as to how it should be built in order
-achieve what I wanted.
+## Documentation for AI usage during this assignment:
 
 1.1:
-No AI usage.
+- None.
+
 
 1.2:
-No AI usage.
+- None.
+
 
 1.3:
-Google search generated (Google AI) (initially, I did go back to review the task later)
-Prompt used:
-"python how to generate multiplication table from user input"
-Code was pasted as a whole from the AI.
-The input variable was added and named manually.
+- Reviewed assignment later and decided to leave the code as is after
+having learned more Python since it was originally written.
+- Google search generated (Google AI)
+(initially, I did go back to review the task later)
+- Prompts:
+* "python how to generate multiplication table from user input"
+- Code was pasted as a whole from the AI.
+- The input variable was added and named manually.
+
 
 1.4:
-#CoPilot AI was used to solve this task.
+- CoPilot AI was used to solve this task.
 Code was pasted from the AI, but I have made some changes to it after revieweing it later on.
 Prompt used:
 "I need help writing a code that does the following: Swap two elements in a given list.
@@ -28,53 +28,56 @@ Prompt used:
 Program should ask the user for two indices that indicate which two elements in the list should be swapped.
 The program should then print the updated list in a readable format."
 
+
 1.5:
-I originally asked AI for help, but then we did a similar example with Andreas and Marcus, which I
-was able to translate into a solution for this task, so I omitted the entire block of code from the
-AI, and reused the code from the lecture/help session with them.
+- Originally AI assisted
+- Went back and reused code from a similar example by Andreas and Marcus,
+which I  was able to translate into a solution for this task.
 
 ----------------------------------------------------------------------
 
 2.1
-Initially I used AI for this task, but I was not able to understand or explain the code,
-so I omitted all AI code and attempted to solve it with no AI interference.
-From what I can tell, the program does what is asked, albeit not very advanced.
+- Initially used AI for this. 
+- Was not able to make sense of the AI code.
+- Discarded AI code and managed to solve it with no AI interference.
+
 
 2.2
-Went back to review task after learning more. I used notes from 
-lectures and Python Crash Course to understand the AI code and be able to explain it.
-Copilot AI.
-Prompt:
-"How would you solve this in python? "Take a list where text and numbers are placed in pairs with names and
-ages like this:
-#["Cecilie", 28, "Bjørn", 30, "Tor", 24, "Anna", 25]
-#Write a program that splits this list into two separate lists, a list for names and a list for ages.""
-#Copilot asks:
-"This works because the names and ages alternate in the list.
-#Would you like to combine these into a dictionary or sort them as well?"
-#My prompt:
-"Yes, I would like to see an example on how to extend the existing code to contain
-a dictionary and sort by age
-#(highest to lowest) in addition to sort by name."
+- Went back to review task after learning more. 
+- Used notes from lectures and Python Crash Course to understand the AI code and be able to explain it.
+- Initially used AI code, but made a mistake when writing the list, and had to go back
+to redo it. AI code was therefore removed.
+- "Would you like to combine these into a dictionary or sort them as well?"
+- Prompt:
+- "Yes, I would like to see an example on how to extend the existing code to contain
+a dictionary and sort by age (highest to lowest) in addition to sort by name."
 As you can see from the entire prompt, the AI also combines the lists to a dictionary, and sorts the
 dictionaries by age (highest to lowest) and by name (alphabetically)
 
 2.3
-AI was not used when I went back to review the task. I made use of notes from lectures and task help,
+- AI was not used when I went back to review the task. I made use of notes from lectures and task help,
 in addition to using the Python Crash Course.
-AI was used when I initially tried to solve the task with my error (the tuples). All info about this
-and the actual code is in the file "namelistsolvedwithtuples.py".
+
 
 2.4
-I redid this task as well due to my mistake. Code with tuples in file "namelistsolvedwithtuples.py"
-along with AI prompts.
-Copilot:
-prompt: (same as the one from 2.1): "Yes, I would like to see an example on how to extend the
-existing code to contain a dictionary and sort by age (highest to lowest) in addition to sort by name."
+- Redid this task as well due to my mistake.
+* Copilot.
+- prompt:
+- (connected to prompt initially used in 2.2, but was later rewritten and AI Code deleted)
+"Yes, I would like to see an example on how to extend the existing code to contain a dictionary 
+and sort by age (highest to lowest) in addition to sort by name."
+- While being mostly AI generated, this assignment led me down a rabbithole where
+I learned a lot about lambda.
+
 
 2.5
-Copilot: Prompts (same as the last one from 2.1): "Yes, I would like to see an example on how to extend the existing code to contain
-a dictionary and sort by age (highest to lowest) in addition to sort by name."
+- Reviewed 3 times (once with advisor) in an attempt to get rid of the parentheses.
+* Copilot: 
+- Prompts (connected to original prompt from 2.1): 
+- "Yes, I would like to see an example on how to extend the existing code to contain a
+dictionary and sort by age (highest to lowest) in addition to sort by name."
+- AI code used for learning.
+
 
 2.6
 No AI use. I reviewed notes from lectures and previous excercises to solve this task.
@@ -82,13 +85,13 @@ No AI use. I reviewed notes from lectures and previous excercises to solve this 
 ----------------------------------------------------------------------
 
 3.1
-Revised:
-Rewrote code with the use of ipaddress module.
-My code did not work, so I had to turn to Copilot for help.
-Copilot AI:
-Prompt:
-"Why is this function not working?
-def valid_ip(ip_input):    
+- Revised:
+- Rewrote code with the use of ipaddress module.
+- My code did not work, so I eventually had to turn to Copilot for help.
+* Copilot AI:
+- Prompt:
+- "Why is this function not working?
+* def valid_ip(ip_input):    
     try:
         ip = ipaddress.ip_address(ip_input)
         ip_input = input("Enter ip address: ")
@@ -99,24 +102,27 @@ def valid_ip(ip_input):
             return True
         else:
             return False"
-Copilot then explained my errors and explained why my code 
-did not work.
+- Copilot then explained my errors and explained why my code did not work.
+
 
 3.2
-No AI use, only Python Crash Course and the
-web page I have documented in "documentation.md"
+- No AI use, only Python Crash Course and the web page I have documented in
+"documentation.md"
+
 
 3.3
-Revised:
-CoPilot AI. Code copied and pasted.
-I was initially able to solve the task using the information
+- Revised:
+- I can not seem to find the conversation I had with Copilot about this
+in order to verify that I have all the info here.
+- I was initially able to solve the task using the information
 documented in "documentation.md", but during revision I noticed
 I had not made the program into a function. When I did it no longer
 worked, so I asked Copilot for help.
-Prompt:
-"Why is this code not working?
+* Copilot:
+- Prompt:
+- "Why is this code not working?
 
-from base64 import b16encode
+"from base64 import b16encode
 
 rgb_input1 = input("Enter first RGB value: (ex: 205)")
 rgb_input2 = input("Enter second RGB value: (ex: 92)")
@@ -137,61 +143,36 @@ def rgb_to_hex():
 
 rgb_to_hex()"
 
-Copilot explained the errors and produced an improved version.
+- Copilot explained the errors and produced an improved version.
 
 
 3.4
-Copilot AI.
-Prompt:
-"I have an assignment that goes like this:
+- Copilot AI.
+* Prompts:
+- "I have an assignment that goes like this:
 Create a function that takes another function as a parameter, some arguments and an expected result,
 and returns true if the actual result matches the expected result, false otherwise.
 Can you give me an example of something like this?"
-"Can I see this code with a more understandable example"
-Reply:
-"Of course! Let's use a real-world example to make it easier to understand.
-Imagine you have a function that calculates the area of a rectangle. You want to test if this
+- "Can I see this code with a more understandable example"
+* Replies:
+- "Of course! Let's use a real-world example to make it easier to understand.
+- Imagine you have a function that calculates the area of a rectangle. You want to test if this
 function gives the correct result when you give it a width and height.
-Here’s how you could write that in Python:"
+- Here’s how you could write that in Python:"
 
 ----------------------------------------------------------------------
 
 4.1
-CoPilot:
-Prompts:
-"In Python, can you give me a simple example on how to create a directory called "Files"
-and add a simple text file to it called "text_file.txt"?"
-This code was not used in the solution. I just wanted to see what it
-would look like in its most basic form.
-Prompt:
-"How can I write this as a function?"
-This code was not used in the solution. I just wanted to extend it to see
-what it would look like wrapped as a function.
-Prompt:
-"Can we limit this function to only create a directory, and take the name
-for the directory as an argument?"
-This code was not used in solution. Only for learning purposes to study
-how it is built.
-Prompt:
-"How can I write this code in order to create different file
-types in a directory?"
-This code was copied and pasted from the AI as I got errors when trying
-to write it manually.
-
-The AI code was then set aside once I had studied the topic closer, and I rewrote
-it by using parts of the AI code, and parts of code created during lectures.
-The original AI code is stored in directory /Oppgave4/ai_code_used_for_learning.py
-Throughout I did pass some smaller questions to the AI, which I was not sure if I
+- Revised
+- Rewritten to use pathlib instead of os.
+- The AI code was mostly deleted, but I reused parts of it,
+in addition to parts of code created during lectures.
+- Throughout I did pass some smaller questions to the AI, which I was not sure if I
 had to include in this documentation.
-
-Rewritten to use pathlib instead of os. Rewrote code.
-Needed some help rewriting parts of it
-as I wasn't sure how to rewrite the code in the prompt below to use pathlib and not os.
-Copilot:
-Prompts:
+* Copilot:
+- Prompts:
 "How to rewrite this using pathlib Path instead of os?
-
-# File name creation:
+     File name creation:
     file_extensions = ["txt", "csv", "log"]
     for _ in range(number_of_files):
         filename = "".join(random.choice(string.ascii_lowercase) for amount in range(8))
@@ -199,21 +180,59 @@ Prompts:
         full_file_name = filename + "." + extension
         file_path = os.path.join(new_directory, full_file_name)"
 
-4.2
 
+4.2
+* Copilot AI
+
+>>The conversation I had with Copilot about this assignment has vanished.
+> I can't find it, and Copilot has no access. However, I managed to grab 
+> some information from the bot eventually. I will post it here:
+> 
+
+> 🔧 Key Points from Our Discussion
+>
+> Custom Module Usage:
+>
+>You used create_dir from your own module:
+modules_local.file_management_using_pathlib.
+We confirmed that this function wraps Path.mkdir(parents=True, exist_ok=True) to safely create directories.
+
+>Directory Structure:
+>
+>You wanted to sort files from a "Files" directory into a "SortedFiles" subdirectory.
+We discussed how to define subfolders for .txt, .csv, and .log files.
+
+>Error Handling:
+>
+>You added a try-except block to catch FileNotFoundError, though we noted that Path("Files") won’t raise this error unless you explicitly try to open a file.
+
+>File Sorting Logic:
+>
+>We walked through how to:
+>
+>Iterate over files in base_dir.
+Check file extensions.
+Move files to the correct subfolder using file.rename(target_path).
+
+>Testing and Debugging:
+>
+>You ran the code and printed paths to verify that files were being moved correctly.
+We discussed how to inspect the contents of "SortedFiles" after sorting.
+
+>Future Improvements:
+>
+>You mentioned possibly expanding the extension mapping or making it dynamic.
+We briefly touched on logging or adding a GUI later.
 
 ----------------------------------------------------------------------
 5.1
-CoPilot AI.
-Prompt:
-The entirety of text describing task 5, including
-the text that describes task 5.1.
-"Please rewrite the code to include the module os."
-"Can I have the same code, only in English? (the contents of the csv file is in Norwegian,
-so that has to stay the same.)"
-I then copied the AI Code and ran it to see if it worked.
-I also asked Copilot to create an informative .pdf explaining the code in its
-entirety so that I can study it.
+- Revised.
+- Rewrote the code.
+- Initially AI Code.
+- Only partially AI now.
+* Initial prompt was the entire block of text from 5 - 5.1.
+- During rewrite I asked only for some assistance from AI.
+- 
 
 5.2
 Copilot AI.

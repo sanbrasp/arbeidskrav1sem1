@@ -1,4 +1,4 @@
-Oppgave 1
+## Oppgave 1
 
 1.1
 - Checked examples from lectures and from Python Crash Course to solve.
@@ -31,7 +31,7 @@ Marcus and Andreas showed us, as I could make more sense of it.
 
 ----------------------------------------------------------------------------------------
 
-Oppgave 2:
+## Oppgave 2:
 
 2.1
 - Revised. Omitted AI code.
@@ -72,7 +72,7 @@ so I have solved from what I was able to understand from the text.
 
 ----------------------------------------------------------------------------------------
 
-Oppgave 3
+## Oppgave 3
 
 3.1
 - Revised.
@@ -118,6 +118,8 @@ this method for converting RGB to Hex. I could not get it encoded to print witho
 
 ----------------------------------------------------------------------------------------
 
+## Oppgave 4
+
 4.1
 - Links:
 - https://docs.python.org/3/library/string.html#module-string
@@ -154,6 +156,7 @@ directory in my "Files" folder.
 
 ----------------------------------------------------------------------------------------
 
+## Oppgave 5
 5.1
 - Revised:
 - Rewrote the code
@@ -191,6 +194,8 @@ plus resources from previous lectures in order to set up try-except blocks and r
 5.5
 - Tried reusing code to solve.
 - Made some errors along the way and had to ask Copilot for help.
-- 
 
 ----------------------------------------------------------------------------------------
+
+>AI-use documented in:<br>
+> /documents/AIuse.md

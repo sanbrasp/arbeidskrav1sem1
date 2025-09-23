@@ -3,15 +3,17 @@ from pathlib import Path
 import random
 import string
 
+
 def create_dir(dir_path):
     """Create a new directory if it doesn't exist."""
-    path = Path(dir_path)#Ensure it is Path object
+    path = Path(dir_path)  # Ensure it is a Path object
 
-    if not path.exists(dir_path):
-        dir_path.mkdir(parents=True)
+    if not path.exists():
+        path.mkdir(parents=True)
         print(f"Directory '{dir_path}' created.")
     else:
-        (f"Directory '{dir_path}' already exists.")
+        print(f"Directory '{dir_path}' already exists.")
+
 
 
 def generate_random_filenames(number_of_files):
@@ -33,7 +35,7 @@ def create_dir_and_random_files(new_dir, number_of_files):
     :param number_of_files: The number of files to create."""
     new_dir = Path(new_dir)
 
-    if not Path.exists(new_dir):
+    if not new_dir.exists():
         new_dir.mkdir(parents=True)
         print(f"Created new directory, '{new_dir}'.")
     else:
@@ -54,7 +56,7 @@ def create_dir_and_random_files(new_dir, number_of_files):
         print(f"Created file: '{file_path}'.")
 
 
-#Ikke ferdig:
+
 def read_and_sort_files(directory_path):
     """Read and sort files in a directory to a target
     directory.

@@ -1,0 +1,20 @@
+- CoPilot:
+* Prompts:
+- "In Python, can you give me a simple example on how to create a directory called "Files"
+and add a simple text file to it called "text_file.txt"?"
+* This code was not used in the solution. I just wanted to see what it
+would look like in its most basic form.
+- Prompts:
+* "How can I write this as a function?"
+- This code was not used in the solution. I just wanted to extend it to see
+what it would look like wrapped as a function.
+* Prompt:
+- "Can we limit this function to only create a directory, and take the name
+for the directory as an argument?"
+* This code was not used in solution. Only for learning purposes to study
+how it is built.
+* Prompt:
+- "How can I write this code in order to create different file
+types in a directory?"
+- This code was copied and pasted from the AI as I got errors when trying
+to write it manually.
