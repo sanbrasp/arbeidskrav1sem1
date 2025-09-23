@@ -59,11 +59,13 @@ would be able to explain the code.
 
 
 2.5
+- Revised 4 times. I could not leave it with the parentheses, so as I have
+documented in "AIuse.md" I turned to Copilot for a full breakdown of how to
+build the code in order to make it do what I wanted.
+<br>Previous solution (with parentheses in output):
 - Used lambda to sort for key (name). 
 - Used previous examples from lectures and task help to solve
-it this way. 
-- The task was difficult to understand as I believe there is an error in the text,
-so I have solved from what I was able to understand from the text.
+it this way.
 
 
 2.6
@@ -192,10 +194,19 @@ plus resources from previous lectures in order to set up try-except blocks and r
 
 
 5.5
-- Tried reusing code to solve.
-- Made some errors along the way and had to ask Copilot for help.
+- I reused a lot of code from 5.2 for this task, and while I tried to build
+it to my preference, I had to check in with Copilot for troubleshooting here and
+there. But for some reason the conversation with Copilot has disappeared, and I
+can't look it up through searching for keywords either.
+- This issue occurred after I clicked "pin" on the conversation pane in the web
+version of Copilot. It moved the pane from the right to the left, and after that
+I found several conversations to be gone.
+- I am not sure how to recreate the conversation and prompts as it was a bit of
+back and forth.
+- All I can do it to document that this code is reused from previous
+AI generated code, semi-self built using the info from that code, and
+partly troubleshot using Copilot where the code was pasted into the prompt
+to find the errors.
+- Lesson learned about Copilot!
 
 ----------------------------------------------------------------------------------------
-
->AI-use documented in:<br>
-> /documents/AIuse.md

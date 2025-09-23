@@ -71,9 +71,17 @@ I learned a lot about lambda.
 
 
 2.5
-- Reviewed 3 times (once with advisor) in an attempt to get rid of the parentheses.
-* Copilot: 
-- Prompts (connected to original prompt from 2.1): 
+- Reviewed 4 times (once with advisor) in an attempt to get rid of the parentheses.
+- Revisited one last time where I turned to Copilot for an explanation:
+* Copilot:
+- "This list: name_age_list = ["Cecilie", 28, "Bjørn", 30, "Tor", 24, "Anna", 25]<br>
+Turn it into a dictionary. <br>(__added this to prompt to see if I had done this correctly.__)
+<br>Then convert the dictionary to a list. <br>(__To see if I made a mistake doing this__)
+<br>Then make it print an output that looks like this: (__Specified how the task wanted the output to look__)<br>
+['Anna': 25, 'Bjørn': 30, 'Cecilie': 28, 'Tor': 24]
+<br>Explain each step briefly."<br>(__To fully understand the code and how it works__)
+
+- Previous Prompts (connected to original prompt from 2.1): 
 - "Yes, I would like to see an example on how to extend the existing code to contain a
 dictionary and sort by age (highest to lowest) in addition to sort by name."
 - AI code used for learning.
@@ -267,7 +275,21 @@ I did not copy the code. I only noticed what Copilot told me and made the change
 - Code reused from 5.2, which was AI generated.
 - Rewrote code, but asked Copilot for help when I ran into errors.
 - The prompts are very long as I passed copilot the full tracebacks
-- 
+- Not sure if they should be added here.
 
 
 5.5
+- I reused a lot of code from 5.2 for this task, and while I tried to build
+it to my preference, I had to check in with Copilot for troubleshooting here and
+there. But for some reason the conversation with Copilot has disappeared, and I
+can't look it up through searching for keywords either.
+- This issue occurred after I clicked "pin" on the conversation pane in the web
+version of Copilot. It moved the pane from the right to the left, and after that
+I found several conversations to be gone.
+- I am not sure how to recreate the conversation and prompts as it was a bit of
+back and forth.
+- All I can do it to document that this code is reused from previous
+AI generated code, semi-self built using the info from that code, and
+partly troubleshot using Copilot where the code was pasted into the prompt
+to find the errors.
+- Lesson learned about Copilot!
