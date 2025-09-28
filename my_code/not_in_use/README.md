@@ -1,6 +1,4 @@
-<!-- PROJECT LOGO -->
-
-<h3 align="center">Arbeidskrav1</h3>
+<h1 align="center">Arbeidskrav1</h1>
 
   <p align="center">
     Arbeidskrav 1 for Sandra Brattli-Aspvik, Backend-Programmering, høst 2025
@@ -19,39 +17,35 @@
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#about-the-project">About The Project</a>
+      <a href="#overview">Overview</a>
       <ul>
-        <li><a href="#built-with">Built With</a></li>
+        <li><a href="#assignment-details">Assignment Details</a></li>
       </ul>
     </li>
     <li>
-      <a href="#getting-started">Getting Started</a>
+      <a href="#installation-setup">Installation & Setup</a>
       <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
+        <li><a href="#usage">Usage</a></li>
+        <li><a href="#ai-usage">AI-Usage</a></li>
       </ul>
     </li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#reflections">Reflections</a></li>
     <li><a href="#contributing">Contributing</a></li>
     <li><a href="#license">License</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
   </ol>
 </details>
 
 
 
-<!-- ABOUT THE PROJECT -->
-## About The Project
-Contained in this project is my "Arbeidskrav1" for Backend Programming
-at Gokstad Akademiet.
+<!-- OVERVIEW -->
+## Overview
+- Arbeidskrav 1 for Backend Programming year 1
+- Each set of tasks solved as a part of the learning experience.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
-
-### Built With
+#### Built With
 
 * Python
 
@@ -60,8 +54,8 @@ at Gokstad Akademiet.
 
 
 
-<!-- GETTING STARTED -->
-## Getting Started
+<!-- ASSIGNMENT DETAILS -->
+## Assignment Details
 
 To activate the .venv:
 - For Linux/macOS environments:
@@ -102,8 +96,7 @@ comments.
 - Revised 3 times.
 - Used examples from previous lectures and task assistance with Marcus and Andreas to try solving.
 - Added comments to explain what the code is doing.
-- As it was written by AI (I have made some changes to it), it was necessary for me to make comments to explain
-the code.
+- Comments added to understand and explain AI code (made a few small changes to the AI code)
 
 
 1.5
@@ -197,8 +190,9 @@ this method for converting RGB to Hex. I could not get it encoded to print witho
 
 
 3.4
-- Created a test function to test my function "rgb_to_hex".
-- Used pytest to run the test.
+- Created a test function to test my function "rgb_to_hex" from using the information <br>
+Python Crash Course.
+- Used pytest to run the test, everything worked as intended at the time of finishing the assignment.
 
 ----------------------------------------------------------------------------------------
 
@@ -271,7 +265,7 @@ plus resources from previous lectures in order to set up try-except blocks and r
 
 5.4
 - Revised.
-- Reused code code from 5.2.
+- Reused code from 5.2.
 - Asked Copilot for help with finding errors and help solving them.
 
 
