@@ -810,6 +810,9 @@ useful lecture related info on there, missing some information and not finding i
 later and having to catch up, ++),<br>
 I finally feel like I have managed to get somewhat organized, and I now have<br>
 a few good pointers on dos and don'ts for next time.<br>
+Note that I asked AI for advice on what to add to the readme and how to set it up.
+AI (Copilot) set me up with a template, as I wasn't able to properly edit the one I was
+advised to use due to a lack of knowledge about the markdown language.
 
 [Back to top](#-table-of-contents)
 
