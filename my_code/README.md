@@ -8,28 +8,29 @@
     ·
     ·
   </p>
-</div>
 
 ---
 
+<a name="table"></a>
+
 ## 📌 Table of Contents
 
-- Overview
-- How to
-- Assignment Details
-    - Assignment 1
-    - Assignment 2
-    - Assignment 3
-    - Assignment 4
-    - Assignment 5
-- AI Usage
-    - Assignment 1
-    - Assignment 2
-    - Assignment 3
-    - Assignment 4
-    - Assignment 5
-- Reflections
-- License
+- [Overview](#-overview)
+- [How to](#-how-to)
+- [Assignment Details](#-assignment-details)
+    - [Assignment 1](#assignment-1---basic-programming)
+    - [Assignment 2](#assignment-2---data-structures)
+    - [Assignment 3](#assignment-3---functions)
+    - [Assignment 4](#assignment-4---file-handling)
+    - [Assignment 5](#assignment-5---file-analyzing)
+- [AI Usage](#-ai-usage)
+    - [Assignment 1](#assignment-1---ai-use)
+    - [Assignment 2](#assignment-2---ai-use)
+    - [Assignment 3](#assignment-3---ai-use)
+    - [Assignment 4](#assignment-4---ai-use)
+    - [Assignment 5](#assignment-5---ai-use)
+- [Reflections](#-reflections)
+- [License](#-license)
 
 ---
 
@@ -40,6 +41,8 @@ Arbeidskrav 1, backend programming:
 - Learning purpose coursework
 - Basic Python (lists, imports, functions, etc)
 - Each set of tasks are located in respective folders, in Jupyter Notebook files.
+
+[Back to top](#-table-of-contents)
 
 ---
 ## 🚀 How to:
@@ -57,6 +60,8 @@ Each set of task in respective folders and Jupyter file.
 >- 
 >>- Using GitBash in Windows:
 >>- source .venv/Scripts/activate
+
+[Back to top](#-table-of-contents)
 
 ---
 ## 📚 Assignment Details
@@ -90,6 +95,9 @@ the code.
 - I initially used AI for this task, but during review I decided to apply the code from the example that
 Marcus and Andreas showed us, as I could make more sense of it.
 
+[Back to top](#-table-of-contents)
+
+---
 
 ### Assignment 2 - Data Structures
 [Oppgave2](./Oppgave2/Oppgave2.ipynb)<br>
@@ -129,6 +137,9 @@ it this way.
 - This task revealed to me that I had made an error in task 2.2.
 - Used notes from lectures and task help to solve the task.
 
+[Back to top](#-table-of-contents)
+
+---
 
 ### Assignment 3 - Functions
 [Oppgave3](./Oppgave3/Oppgave3.ipynb)<br>
@@ -173,6 +184,9 @@ this method for converting RGB to Hex. I could not get it encoded to print witho
 - Created a test function to test my function "rgb_to_hex".
 - Used pytest to run the test.
 
+[Back to top](#-table-of-contents)
+
+---
 
 ### Assignment 4 - File Handling
 [Oppgave4](./Oppgave4/Oppgave4.ipynb)<br>
@@ -209,6 +223,9 @@ into lists.
 os.chdir was what I was looking for in order to create a new
 directory in my "Files" folder.
 
+[Back to top](#-table-of-contents)
+
+---
 
 ### Assignment 5 - File Analyzing
 [Oppgave5](./Oppgave5/Oppgave5.ipynb)<br>
@@ -245,10 +262,12 @@ plus resources from previous lectures in order to set up try-except blocks and r
 5.5
 - Tried reusing code to solve.
 - Made some errors along the way and had to ask Copilot for help.
+<br><hr>
+[🔼 Back to top](#top)
 
 ---
 
-## 🤖 AI Usage Documentation
+## 🤖 AI Usage
 Document any AI assistance used:
 What tasks were AI-assisted? (e.g., code generation, debugging, README writing)
 What prompts were used?
@@ -287,6 +306,9 @@ I decided to keep the code as is after reading up on it.
 - (Originally AI assisted, but rewritten using notes)
 - Went back and reused code from a similar example by Andreas and Marcus,
 which I was able to translate into a solution for this task.
+
+
+[Back to top](#-table-of-contents)
 
 ---
 
@@ -351,6 +373,9 @@ it this way.
 
 2.6
 - Used notes from lectures and task help to solve the task.
+
+
+[Back to top](#-table-of-contents)
 
 ---
 
@@ -453,6 +478,8 @@ The function prints the result but doesn't return it, which limits its reusabili
 
 3.4
 - No AI.
+
+[Back to top](#-table-of-contents)
 
 ---
 
@@ -655,6 +682,8 @@ Would you like help modifying create_dir() to ensure it works smoothly with Path
 
 - Went on to have a conversation about my function create_dir, and made sure it worked properly.
 
+[Back to top](#-table-of-contents)
+
 ---
 
 ### Assignment 5 - AI Use
@@ -718,9 +747,12 @@ partly troubleshot using Copilot where the code was pasted into the prompt
 to find the errors.
 - Lesson learned about Copilot!
 
+
+[Back to top](#-table-of-contents)
+
 ---
 
-💭 Reflections
+### 💭 Reflections
 
 * What did I learn?<br><br>
   - About many different built-in functions, libraries and modules,
@@ -766,6 +798,8 @@ of each task so that I don't forget anything or lose any of the information.
     - Be better at asking my fellow student for advice.
     - Save important conversations with Copilot for later reference!
     - Learn more markup styling so my Readme and Jupyter Notebooks look better.
+    - Next time I will be aware that the Readme is also looking for my thought process, not only
+the code and how I came by it (self written, AI, other sources, etc).
 <br><br><br>
 
 * In summary:
@@ -777,14 +811,17 @@ later and having to catch up, ++),<br>
 I finally feel like I have managed to get somewhat organized, and I now have<br>
 a few good pointers on dos and don'ts for next time.<br>
 
+[Back to top](#-table-of-contents)
 
 
 <br><br>
 
 ---
 
-📄 License
+### 📄 License
 
 This project is for personal educational purposes.
 
 ---
+
+[Back to top](#-table-of-contents)
