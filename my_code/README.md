@@ -18,17 +18,17 @@
 - [Overview](#-overview)
 - [How to](#-how-to)
 - [Assignment Details](#-assignment-details)
-    - [Assignment 1](#assignment-1---basic-programming)
-    - [Assignment 2](#assignment-2---data-structures)
-    - [Assignment 3](#assignment-3---functions)
-    - [Assignment 4](#assignment-4---file-handling)
-    - [Assignment 5](#assignment-5---file-analyzing)
+    - [Assignment 1 - Basic Programming](#assignment-1---basic-programming)
+    - [Assignment 2 - Data Structures](#assignment-2---data-structures)
+    - [Assignment 3 - Functions](#assignment-3---functions)
+    - [Assignment 4 - File Handling](#assignment-4---file-handling)
+    - [Assignment 5 - File Analysing](#assignment-5---file-analyzing)
 - [AI Usage](#-ai-usage)
-    - [Assignment 1](#assignment-1---ai-use)
-    - [Assignment 2](#assignment-2---ai-use)
-    - [Assignment 3](#assignment-3---ai-use)
-    - [Assignment 4](#assignment-4---ai-use)
-    - [Assignment 5](#assignment-5---ai-use)
+    - [Assignment 1 - AI Use](#assignment-1---ai-use)
+    - [Assignment 2 - AI Use](#assignment-2---ai-use)
+    - [Assignment 3 - AI Use](#assignment-3---ai-use)
+    - [Assignment 4 - AI Use](#assignment-4---ai-use)
+    - [Assignment 5 - AI Use](#assignment-5---ai-use)
 - [Reflections](#-reflections)
 - [License](#-license)
 
@@ -48,16 +48,16 @@ Arbeidskrav 1, backend programming:
 ## 🚀 How to:
 
 >Project name "arbeidskrav1"
-/my_code/
-Each set of task in respective folders and Jupyter file.
+/my_code/ 
+- Each set of task in respective folders and Jupyter file.
 
 >> To activate the .venv:
 >>- For Linux/macOS environments:
 >>- source .venv/bin/activate
->- 
+>
 >>- For Windows environments:
 >>- .venv\Scripts\activate.bat
->- 
+>
 >>- Using GitBash in Windows:
 >>- source .venv/Scripts/activate
 
@@ -95,6 +95,7 @@ the code.
 - I initially used AI for this task, but during review I decided to apply the code from the example that
 Marcus and Andreas showed us, as I could make more sense of it.
 
+---
 [Back to top](#-table-of-contents)
 
 ---
@@ -102,7 +103,7 @@ Marcus and Andreas showed us, as I could make more sense of it.
 ### Assignment 2 - Data Structures
 [Oppgave2](./Oppgave2/Oppgave2.ipynb)<br>
 2.1
-- Revised. Omitted AI code.
+- Revised. Discarded AI code.
 - Started fresh and tried to solve the task without importing datetime to the best of my 
 capabilities.
 
@@ -137,6 +138,8 @@ it this way.
 - This task revealed to me that I had made an error in task 2.2.
 - Used notes from lectures and task help to solve the task.
 
+---
+
 [Back to top](#-table-of-contents)
 
 ---
@@ -166,7 +169,7 @@ the assignment.
 3.3
 Revised:
 - Changed code into a function.
-- Documented in "AIuse.md", as I had to get help from CoPilot.
+- I had to get help from CoPilot.
 - Links:
 - https://stackoverflow.com/questions/3380726/converting-an-rgb-color-tuple-to-a-hexidecimal-string
 - https://stackoverflow.com/a/63569129/31359168
@@ -183,6 +186,8 @@ this method for converting RGB to Hex. I could not get it encoded to print witho
 3.4
 - Created a test function to test my function "rgb_to_hex".
 - Used pytest to run the test.
+
+---
 
 [Back to top](#-table-of-contents)
 
@@ -223,6 +228,8 @@ into lists.
 os.chdir was what I was looking for in order to create a new
 directory in my "Files" folder.
 
+---
+
 [Back to top](#-table-of-contents)
 
 ---
@@ -250,7 +257,7 @@ on the original AI Code.
 5.3
 - Revised.
 - Reused code.
-- Had to ask Copilot for some help solving my errors to fix the code.
+- Asked Copilot for some help solving my errors to fix the code.
 - Initially I used an example from Python Crash Course to set up reading of the file and extract the data I wanted,
 plus resources from previous lectures in order to set up try-except blocks and read the file using "with open".
 
@@ -260,20 +267,20 @@ plus resources from previous lectures in order to set up try-except blocks and r
 - Asked Copilot for help with finding errors and help solving them.
 
 5.5
-- Tried reusing code to solve.
+- Reused code to solve.
 - Made some errors along the way and had to ask Copilot for help.
-<br><hr>
+
+---
+
 [🔼 Back to top](#top)
 
 ---
 
 ## 🤖 AI Usage
-Document any AI assistance used:
-What tasks were AI-assisted? (e.g., code generation, debugging, README writing)
-What prompts were used?
-What parts were manually written or modified?
 
 ### Assignment 1 - AI Use
+AI was used to create a template for this README.
+
 1.1
 - No AI usage.
 
@@ -292,10 +299,10 @@ having learned more Python since it was originally written.
 
 1.4
 - CoPilot AI was used to solve this task.
-Code was pasted from the AI, but I have made some changes to it after reviewing it later on.
-Prompt used:
-"I need help writing a code that does the following: Swap two elements in a given list.
-(list: apple, banana, orange, grap, kiwi)
+- Code was pasted from the AI, but I have made some changes to it after reviewing it later on.
+* Prompt used:
+- "I need help writing a code that does the following: Swap two elements in a given list.
+- (list: apple, banana, orange, grap, kiwi)
 Program should ask the user for two indices that indicate which two elements in the list should be swapped.
 The program should then print the updated list in a readable format."
 - AI code was generated before I realized Python Crash Course explained this very well
@@ -307,6 +314,7 @@ I decided to keep the code as is after reading up on it.
 - Went back and reused code from a similar example by Andreas and Marcus,
 which I was able to translate into a solution for this task.
 
+---
 
 [Back to top](#-table-of-contents)
 
@@ -342,7 +350,7 @@ would be able to explain the code.
 
 2.5
 - Revised 4 times. I could not leave it with the parentheses, so as I have
-documented in "AIuse.md" I turned to Copilot for a full breakdown of how to
+documented in the section about AI Use. I turned to Copilot for a full breakdown of how to
 build the code in order to make it do what I wanted.
 * Copilot:
 - Prompt:
@@ -352,11 +360,10 @@ build the code in order to make it do what I wanted.
 - Then make it print an output that looks like this:['Anna': 25, 'Bjørn': 30, 'Cecilie': 28, 'Tor': 24]
 - Explain each step briefly."
 * Main part of the code I needed help with:
->Step 3: Print the formatted list<br>
+>Print the formatted list<br>
 >>print(f"[{', '.join(formatted_list)}]")
 
 >Previous attempt code:
->
 >>list_of_dict = list(sorted(name_age_dict.items(), key=lambda item: item[0]))
 
 >Attempt together with advisor:
@@ -369,11 +376,14 @@ build the code in order to make it do what I wanted.
 - Used lambda to sort for key (name). 
 - Used previous examples from lectures and task help to solve
 it this way.
+- Advisor helped me with this task, but I must have made a mistake because the output<br>
+broke, so I decided to redo it.
 
 
 2.6
 - Used notes from lectures and task help to solve the task.
 
+---
 
 [Back to top](#-table-of-contents)
 
@@ -445,19 +455,16 @@ rgb_input1 = input("Enter first RGB value: (ex: 205)")
 rgb_input2 = input("Enter second RGB value: (ex: 92)")
 rgb_input3 = input("Enter third RGB value: (ex: 92)")
 
-def rgb_to_hex():
-    try:
-
-        rgb_input1 = int(rgb_input1)
-        rgb_input2 = int(rgb_input2)
-        rgb_input3 = int(rgb_input3)
-        rgb_triplet = (rgb_input1, rgb_input2, rgb_input3)
-        print("Hex code:")
-        print(b'#'+b16encode(bytes(rgb_triplet)))
-
-    except ValueError:
-        print("Invalid input, please stay in RGB range between 0 and 255")
-
+>def rgb_to_hex():<br>
+    try:<br>
+        rgb_input1 = int(rgb_input1)<br>
+        rgb_input2 = int(rgb_input2)<br>
+        rgb_input3 = int(rgb_input3)<br>
+        rgb_triplet = (rgb_input1, rgb_input2, rgb_input3)<br>
+        print("Hex code:")<br>
+        print(b'#'+b16encode(bytes(rgb_triplet)))<br>
+    except ValueError:<br>
+        print("Invalid input, please stay in RGB range between 0 and 255")<br>
 rgb_to_hex()"
 
 * Reply:
@@ -479,6 +486,8 @@ The function prints the result but doesn't return it, which limits its reusabili
 3.4
 - No AI.
 
+---
+
 [Back to top](#-table-of-contents)
 
 ---
@@ -491,10 +500,10 @@ The function prints the result but doesn't return it, which limits its reusabili
 * Reply:
 - "To create a new directory using pathlib.Path, you can use <br>
 the .mkdir() method. Here's a simple example:"
->from pathlib import Path
-> Define the path for the new directory
->new_dir = Path("my_new_directory")
-> Create the directory
+>from pathlib import Path<br>
+> #Define the path for the new directory<br>
+>new_dir = Path("my_new_directory")<br>
+> #Create the directory<br>
 >new_dir.mkdir()
 - "Optional arguments:<br>
 parents=True: Creates any missing parent directories.<br>
@@ -502,9 +511,10 @@ exist_ok=True: Avoids raising an error if the directory already exists."<br>
 - "Example with both options:"
 - >new_dir.mkdir(parents=True, exist_ok=True)
 - Prompt:
-- "Why does this code not print that a new directory is created if the directory does not already exist, and not print that the directory already exists if it does?from pathlib import Path
->import random
->import string
+- "Why does this code not print that a new directory is created if the directory does not already exist, and not print that the directory already exists if it does?
+>from pathlib import Path<br>
+>import random<br>
+>import string<br>
 >
 >def create_dir_and_random_files(new_dir):<br>
 >    """Create a new directory and a random number of files.<br>
@@ -513,7 +523,6 @@ exist_ok=True: Avoids raising an error if the directory already exists."<br>
 >    try:<br>
 >        new_dir = Path(new_dir)<br>
 >        new_dir.mkdir(parents=True, exist_ok=True)<br>
->
 >       if not Path.exists(new_dir):<br>
 >            new_dir.mkdir(parents=True, exist_ok=True)<br>
 >            print("Creating new directory")<br>
@@ -536,15 +545,6 @@ You're checking if not Path.exists(new_dir) after you've already created the dir
 never be True.
 The FileExistsError exception will never be raised because exist_ok=True suppresses it."
 
-
-"How to rewrite this using pathlib Path instead of os?
-     File name creation:
-    file_extensions = ["txt", "csv", "log"]
-    for _ in range(number_of_files):
-        filename = "".join(random.choice(string.ascii_lowercase) for amount in range(8))
-        extension = random.choice(file_extensions)
-        full_file_name = filename + "." + extension
-        file_path = os.path.join(new_directory, full_file_name)"
 * Prompt:
 - "How to rewrite this using pathlib Path instead of os?# File name creation:
     >file_extensions = ["txt", "csv", "log"]<br>
@@ -582,23 +582,19 @@ import os<br>
 from modules_local.file_management_using_pathlib import create_dir<br>
 
 
-try:
-    dir_path = Path("Files")
-
-    if dir_path.is_dir():
-        for file in dir_path.iterdir():
-            print(f"Path and filenames: '{file}'.")
-
-except FileNotFoundError:
-    print("File not found")
-
+>try:<br>
+    dir_path = Path("Files")<br>
+    if dir_path.is_dir():<br>
+        for file in dir_path.iterdir():<br>
+            print(f"Path and filenames: '{file}'.")<br>
+except FileNotFoundError:<br>
+    print("File not found")<br>
 #Change working directory to "Files" where "SortedFiles" should be:<br>
 os.chdir("Files")<br>
 #Create the directory "SortedFiles" in the directory "Files":<br>
 create_dir("SortedFiles")<br>
 #Navigate to "SortedFiles" to generate subfolder:<br>
 os.chdir("SortedFiles")<br>
-
 #Create the directories within "SortedFiles"<br>
 create_dir("txt-files")<br>
 create_dir("csv-files")<br>
@@ -641,7 +637,7 @@ When you do:"
 Instead of changing directories, just build paths using Path and work with them directly."
 "Refactored version of your code (no os.chdir()):"
 
-from pathlib import Path<br>
+>from pathlib import Path<br>
 from modules_local.file_management_using_pathlib import create_dir<br>
 <br>
 #Define base paths<br>
@@ -682,6 +678,8 @@ Would you like help modifying create_dir() to ensure it works smoothly with Path
 
 - Went on to have a conversation about my function create_dir, and made sure it worked properly.
 
+---
+
 [Back to top](#-table-of-contents)
 
 ---
@@ -693,28 +691,59 @@ Would you like help modifying create_dir() to ensure it works smoothly with Path
 - Initially AI Code.
 - Only partially AI now.
 * Initial prompt was the entire block of text from 5 - 5.1.
-- During rewrite I asked only for some assistance from AI.
+- During rewrite I asked only for some assistance from AI,<br>
+however, I can't find the conversation in the chat history.
 
 5.2
-Copilot AI.
-Code partially copied from AI, partially made up from the contents from 5.1.
-Prompts:
-"“Based on the previous code you created, I need to write a function that 
+* Copilot AI.
+- Code partially copied from AI, partially made up from the contents from 5.1.
+* Prompts:
+- "“Based on the previous code you created, I need to write a function that 
 counts how many books of each genre have been loaned out.”
-“I still need the try except block. Can you repeat the code but keep the try except block?”
-“I would like to add an exception that catches numerical values in the genre and skips them.”
-“Why is this code not omitting the result '10/06/2024' from the results?”
-(You shared your code and asked why a date-like value was still being included.)
-“Why is this code not omitting the result '10/06/2024' from results?”
-(You shared a revised version of the code and asked again why the issue persisted.)
-“It works now!”
-(You confirmed the fix was successful.)
+- Reply:
+- "Great! Based on the previous code, we can write a function that counts how many books of each genre have been loaned out from the bokutlån.csv file.
+Here’s a well-commented version of that function in English:" (Did not use this code)
+- Prompt:
+- “I still need the try except block. Can you repeat the code but keep the try except block?”
+- Reply:
+- "Perfect! Here's the updated version of the function that counts how many books of each genre have been loaned out, and includes a try-except block to 
+handle invalid values gracefully:"
+- Prompt:
+- “I would like to add an exception that catches numerical values in the genre and skips them.”
+- Reply:
+- "Here’s the updated version of the function that:
+1. Counts how many books of each genre have been loaned out
+2. Includes a try-except block
+3. Skips rows where the genre is a number (e.g., "123")"
+- Prompt:
+- “Why is this code not omitting the result '10/06/2024' from the results?”
+- (You shared your code and asked why a date-like value was still being included.)
+- Reply:
+- "Great question! The issue likely comes from this line in your code:
+- >if genre.isnumeric():
+
+This condition only checks if the entire string consists of digits (like "123").<br>
+However, "10/06/2024" contains slashes (/), so it is not considered numeric by .isnumeric()
+— even though it's clearly a date, not a genre.
+To catch values like "10/06/2024" (or any other date-like or invalid genre), you can use a more robust check. For example, you can try to detect and skip values that look like dates using a try-except block with datetime.strptime.
+Here’s how you can modify your code: (new code)<br>
+Why this works:<br>
+datetime.strptime(genre, "%d/%m/%Y") tries to parse the string as a date.
+If it succeeds, we know it's a date and skip it.
+If it fails, we assume it's a valid genre and continue.
+- Prompt:
+- “Why is this code not omitting the result '10/06/2024' from results?”
+- (You shared a revised version of the code and asked again why the issue persisted.)
+- (At this point Copilot pointed out that I still had the exact same error in my code as above because
+I forgot to change it.)
+- “It works now!”
+- (You confirmed the fix was successful.)
 
 5.3
 - Copilot AI.
-* Prompt:
+- Prompt:
 - "Why is my code returning an empty directory for "extend_days"? (...my full code)"
-* Response:
+- Response:
 - "Thanks for sharing your code, Sandra! The issue is likely caused by reading the CSV file twice using 
 the same reader object. Once you've iterated over reader to populate loan_period, it's exhausted, so the second 
 loop for extend_days doesn't run."
@@ -747,6 +776,7 @@ partly troubleshot using Copilot where the code was pasted into the prompt
 to find the errors.
 - Lesson learned about Copilot!
 
+---
 
 [Back to top](#-table-of-contents)
 
@@ -756,11 +786,12 @@ to find the errors.
 
 * What did I learn?<br><br>
   - About many different built-in functions, libraries and modules,
-for example datetime, b16encode, ipaddress, etc.
+for example datetime, b16encode, ipaddress, pathlib etc.
   - More easily look up what I am looking for online.
   - New terminology.
   - Different ways of handling files.
   - Fixing bugs.
+  - Building functions.
   - Troubleshooting code.
   - RGB to Hex.
   - Using GitLab and GitBash.
@@ -805,7 +836,7 @@ the code and how I came by it (self written, AI, other sources, etc).
 * In summary:
 <br><br>
 After some initial startup hiccups (not realizing there was a book(s),<br>
-not realizing there were weekly tasks, learning to navigate minGA and finding the<br>
+forgetting there were weekly tasks, learning to navigate minGA and finding the<br>
 useful lecture related info on there, missing some information and not finding it until<br> 
 later and having to catch up, ++),<br>
 I finally feel like I have managed to get somewhat organized, and I now have<br>
@@ -814,9 +845,11 @@ Note that I asked AI for advice on what to add to the readme and how to set it u
 AI (Copilot) set me up with a template, as I wasn't able to properly edit the one I was
 advised to use due to a lack of knowledge about the markdown language.
 
+---
+
 [Back to top](#-table-of-contents)
 
-
+---
 <br><br>
 
 ---
@@ -828,3 +861,5 @@ This project is for personal educational purposes.
 ---
 
 [Back to top](#-table-of-contents)
+
+---
