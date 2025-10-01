@@ -38,7 +38,7 @@
 
 Arbeidskrav 1, backend programming:
 - Tasks solved, all types of help allowed
-- Learning purpose coursework
+- Learning purpose coursework, first hand-in
 - Basic Python (lists, imports, functions, etc)
 - Each set of tasks are located in respective folders, in Jupyter Notebook files.
 
@@ -692,7 +692,7 @@ Would you like help modifying create_dir() to ensure it works smoothly with Path
 - Only partially AI now.
 * Initial prompt was the entire block of text from 5 - 5.1.
 - During rewrite I asked only for some assistance from AI,<br>
-however, I can't find the conversation in the chat history.
+however, I unfortunately can't find the conversation in the chat history (lesson learned).
 
 5.2
 * Copilot AI.
@@ -801,6 +801,7 @@ for example datetime, b16encode, ipaddress, pathlib etc.
 styling tips.
   - Setting up my own functions and calling them in my code.
   - Reusing code.
+  - Learning about and trying several different ways for achieving the same result.
 
 <br><br>
 
@@ -843,7 +844,19 @@ I finally feel like I have managed to get somewhat organized, and I now have<br>
 a few good pointers on dos and don'ts for next time.<br>
 Note that I asked AI for advice on what to add to the readme and how to set it up.
 AI (Copilot) set me up with a template, as I wasn't able to properly edit the one I was
-advised to use due to a lack of knowledge about the markdown language.
+advised to use due to a lack of knowledge about the markdown syntax.
+<br><br>
+For next time I aim to use Copilot differently, and rather have it help me find sources of information
+before I let it provide me with any code. One of the reasons I turned to it quite this often
+was due to me taking a bit of time until I realized there was an actual book and a lot of relevant
+information on minGA. It has been a bit of a trial and error, but I have learned a lot during
+this time that I will take with me as this path continues.
+I have been made aware of things I need to practice more, and also seen that some things are now
+starting to stick.
+<br><br>
+I am looking forward to the feedback I'll receive on this project, especially when it comes
+to how to properly and tidily document AI usage.
+
 
 ---
 
@@ -856,7 +869,7 @@ advised to use due to a lack of knowledge about the markdown language.
 
 ### 📄 License
 
-This project is for personal educational purposes.
+This project is for personal educational purposes only.
 
 ---
 
