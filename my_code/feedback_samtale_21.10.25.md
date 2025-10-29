@@ -265,6 +265,8 @@ for ext, count in moved_files.items():
   (try-except-blokken f.eks)
 - Forlag fra Copilot om å bruke defaultdict for oppsummering - dette skal jeg teste videre med annen kode
 - Jeg skal bli flinkere til å legge inn kommentarer der det burde være kommentarer.
+- Det gikk litt for fort i svingene på 5.4. Jeg skulle omskrive koden fra 5.2, men der har jeg tydeligvis rett og slett
+glemt å skrive den om, slik at den nå gjør akkurat det samme som koden i 5.2. Fordi det er samme kode.
 
 
 # Muntlige punkter (Copilot)
